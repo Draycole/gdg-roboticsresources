@@ -1,8 +1,8 @@
-# Session 2026-27
+# 2026-27 Academic Session
 
-Our project for this session i♦s a **two-wheeled self-balancing robot**, built in two halves:
+Our flagship long-term project for this session is a **two-wheeled self-balancing robot**, that we'll build in two parts:
 
-- **Alpha Semester** simulation, then reinforcement learning compared against PID and LQR.
+- **Alpha Semester** running and perfecting the robot in simulation, then reinforcement learning that we'll compare against standard algorithms (PID and LQR).
 - **Omega Semester** build the hardware and deploy the best controller on it.
 
 The reusable code and the write-up are in [self-balancing-robot](../../04-control-and-simulation/self-balancing-robot).
@@ -12,14 +12,17 @@ The reusable code and the write-up are in [self-balancing-robot](../../04-contro
 | Date | What we did | Material |
 |---|---|---|
 | 25 Oct | Intro meeting | |
-| 07 Nov | Setup guide shared with the group: Python, VS Code, virtual environment, MuJoCo and PPO packages | [TODO: link to the guide in 00-start-here] |
-| [TODO] | RL starter pack session. Members trained a PPO policy on their own computers | [self-balancing-robot](../../04-control-and-simulation/self-balancing-robot) |
+| 08 Nov | RL starter pack session. Everyone trained a PPO policy on their own computers. Used the inverted pendulum environment (cartpole) to train the model to balance a stick on its own. Also plotted the performance graph over time and watched our baby improve. | [Cartpole Code](../../04-control-and-simulation/self-balancing-robot/cartpole/) or [Cartpole .zip](https://github.com/Draycole/gdg-roboticsresources/releases/tag/rl-starter-v1)|
+| 22 Nov | Intro and overview of mathematical optimization techniques (search algorithms). We used Gradient Search (steepest-ascent hill-climbing) to guess the right code to crack a virtual safe | [TODO: link to the guide in 00-start-here] |
+| -- | -- | -- |
 
-Add a short file to `session-notes/` after each meeting.
 
 ## Starter pack
 
-The RL starter pack is available as a download on the [Releases page](https://github.com/Draycole/gdg-roboticsresources/releases). [TODO: link the specific release once it exists]
+The RL starter pack is available as a download on the [Releases page](https://github.com/Draycole/gdg-roboticsresources/releases).  
+You can get the zip file with the project code for the cartpole project on [Cartpole PPO RL Starter Pack](https://github.com/Draycole/gdg-roboticsresources/releases#release-rl-starter-v1)  
+You've got to scroll down and download the first asset; `cartpole-ppo-starter.zip` then unzip and run the code.  
+The exact order and explanation on how to get it running is
 
 ## Checkpoints
 
