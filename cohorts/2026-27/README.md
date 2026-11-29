@@ -13,7 +13,7 @@ The reusable code and the write-up are in [self-balancing-robot](../../04-contro
 |---|---|---|
 | 25 Oct | Intro meeting | |
 | 08 Nov | RL starter pack session. Everyone trained a PPO policy on their own computers. Used the inverted pendulum environment (cartpole) to train the model to balance a stick on its own. Also plotted the performance graph over time and watched our baby improve. | [Cartpole Code](../../04-control-and-simulation/self-balancing-robot/cartpole/) or [Cartpole .zip](https://github.com/Draycole/gdg-roboticsresources/releases/tag/rl-starter-v1)|
-| 22 Nov | Intro and overview of mathematical optimization techniques (search algorithms). We used Gradient Search (steepest-ascent hill-climbing) to guess the right code to crack a virtual safe | [TODO: link to the guide in 00-start-here] |
+| 22 Nov | Intro and overview of mathematical optimization techniques (search algorithms). We used Gradient Search (steepest-ascent hill-climbing) to guess the right code to crack a virtual safe | [Safe-Cracker.py](../../04-control-and-simulation/rl-walkthrough/01-safe-cracker/safe-cracker.py) |
 | -- | -- | -- |
 
 
