@@ -8,6 +8,8 @@ Make things move correctly, and test them in simulation before building hardware
 |---|---|---|
 | [self-balancing-robot](self-balancing-robot) | A two-wheeled robot balanced three ways: PID, LQR, and a PPO policy trained in MuJoCo | Simulation in progress (currently covering RL); hardware planned for omega semester |
 | [drone-build](drone-build) | IMU data from a handheld drone prototype streamed into a PyBullet simulation | Finished Omega 25/26 |
+| [safe-cracker](rl-walkthrough/01-safe-cracker/) | A hands-on interactive intro to optimization algorithms (this one uses hill climbing) | -- |
+| [cartpole](self-balancing-robot/cartpole/) | An intro to using PPO to train an RL Model | Deployed and trained with results in [submissions](../cohorts/2026-27/submissions/) |
 
 ## Planned
 
